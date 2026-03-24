@@ -1,2 +1,2 @@
-[[command]]
-[[github]]
+- [[command]]
+- [[github]]
